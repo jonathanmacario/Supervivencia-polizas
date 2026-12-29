@@ -1,0 +1,20 @@
+# Datos reales y resultados: NUNCA subir a GitHub
+data/*
+!data/.gitkeep
+output/*
+!output/.gitkeep
+*.xlsx
+*.xls
+*.csv
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.Rapp.history
+renv/library/
+*.Rproj
+
+# SO
+.DS_Store
+Thumbs.db
